@@ -1,0 +1,51 @@
+icd10_code,description,prevalence_per_100k
+I10,Essential hypertension,29000.0
+E11,Type 2 diabetes mellitus,9400.0
+J45,Asthma,7800.0
+M54,Dorsalgia (back pain),26000.0
+F32,Depressive episode,8200.0
+F41,Anxiety disorders,18000.0
+K21,Gastro-oesophageal reflux disease,14000.0
+J06,Acute upper respiratory infection,38000.0
+N39,Other disorders of urinary system,6500.0
+I25,Chronic ischaemic heart disease,6200.0
+E78,Disorders of lipoprotein metabolism,24000.0
+J44,COPD,3100.0
+I48,Atrial fibrillation and flutter,2900.0
+N18,Chronic kidney disease,4200.0
+E66,Obesity,39000.0
+C34,Malignant neoplasm of bronchus and lung,58.0
+C50,Malignant neoplasm of breast,128.0
+Z87,Personal history of diseases,12000.0
+M79,Other soft tissue disorders,19000.0
+R05,Cough,44000.0
+G47,Sleep disorders,8700.0
+R51,Headache,31000.0
+L30,Other dermatitis,9800.0
+J20,Acute bronchitis,12000.0
+K92,Other diseases of digestive system,4100.0
+G35,Multiple sclerosis,33.0
+M05,Rheumatoid arthritis,86.0
+I50,Heart failure,2100.0
+Z79,Long-term drug therapy,18000.0
+E10,Type 1 diabetes mellitus,470.0
+Q21,Congenital malformations of cardiac septa,82.0
+G40,Epilepsy,640.0
+F20,Schizophrenia,100.0
+F31,Bipolar affective disorder,240.0
+C18,Malignant neoplasm of colon,44.0
+B20,Human immunodeficiency virus disease,320.0
+A41,Sepsis,95.0
+K50,Crohn's disease,119.0
+K51,Ulcerative colitis,130.0
+G20,Parkinson's disease,180.0
+G30,Alzheimer's disease,520.0
+E84,Cystic fibrosis,0.8
+G12,Spinal muscular atrophy,1.1
+Q78,Other osteochondrodysplasias,2.4
+E70,Phenylketonuria,0.6
+G10,Huntington's disease,5.7
+Q87,Marfan syndrome,2.5
+E75,Gaucher disease,0.4
+D57,Sickle cell disorders,28.0
+Q61,Polycystic kidney disease,120.0

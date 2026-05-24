@@ -1,0 +1,51 @@
+name,city,province_state,country
+Toronto General Hospital,Toronto,ON,Canada
+Mount Sinai Hospital,Toronto,ON,Canada
+Sunnybrook Health Sciences Centre,Toronto,ON,Canada
+St. Michael's Hospital,Toronto,ON,Canada
+The Ottawa Hospital,Ottawa,ON,Canada
+Kingston General Hospital,Kingston,ON,Canada
+London Health Sciences Centre,London,ON,Canada
+Hamilton Health Sciences,Hamilton,ON,Canada
+McMaster University Medical Centre,Hamilton,ON,Canada
+Children's Hospital of Eastern Ontario,Ottawa,ON,Canada
+The Hospital for Sick Children,Toronto,ON,Canada
+University Health Network,Toronto,ON,Canada
+North York General Hospital,North York,ON,Canada
+Humber River Hospital,Toronto,ON,Canada
+Trillium Health Partners,Mississauga,ON,Canada
+Vancouver General Hospital,Vancouver,BC,Canada
+BC Children's Hospital,Vancouver,BC,Canada
+St. Paul's Hospital,Vancouver,BC,Canada
+Royal Jubilee Hospital,Victoria,BC,Canada
+Foothills Medical Centre,Calgary,AB,Canada
+Peter Lougheed Centre,Calgary,AB,Canada
+University of Alberta Hospital,Edmonton,AB,Canada
+Royal Alexandra Hospital,Edmonton,AB,Canada
+Stollery Children's Hospital,Edmonton,AB,Canada
+Regina General Hospital,Regina,SK,Canada
+Royal University Hospital,Saskatoon,SK,Canada
+Health Sciences Centre,Winnipeg,MB,Canada
+St. Boniface Hospital,Winnipeg,MB,Canada
+QEII Health Sciences Centre,Halifax,NS,Canada
+Saint John Regional Hospital,Saint John,NB,Canada
+Dr. H. Bliss Murphy Cancer Centre,St. John's,NL,Canada
+Montreal General Hospital,Montreal,QC,Canada
+McGill University Health Centre,Montreal,QC,Canada
+Hotel-Dieu de Quebec,Quebec City,QC,Canada
+Centre Hospitalier Universitaire de Montreal,Montreal,QC,Canada
+Massachusetts General Hospital,Boston,MA,USA
+Johns Hopkins Hospital,Baltimore,MD,USA
+Mayo Clinic,Rochester,MN,USA
+Cleveland Clinic,Cleveland,OH,USA
+UCSF Medical Center,San Francisco,CA,USA
+UCLA Medical Center,Los Angeles,CA,USA
+NewYork-Presbyterian Hospital,New York,NY,USA
+NYU Langone Health,New York,NY,USA
+Mount Sinai Health System,New York,NY,USA
+Brigham and Women's Hospital,Boston,MA,USA
+Northwestern Memorial Hospital,Chicago,IL,USA
+Rush University Medical Center,Chicago,IL,USA
+Cedars-Sinai Medical Center,Los Angeles,CA,USA
+Stanford Health Care,Stanford,CA,USA
+University of Michigan Health,Ann Arbor,MI,USA

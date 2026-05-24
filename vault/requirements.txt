@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+cryptography
+pyotp
+httpx
+python-multipart
+aiosqlite
+pkcs11

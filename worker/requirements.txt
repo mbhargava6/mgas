@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+spacy
+pytesseract
+pdf2image
+python-docx
+httpx
+cryptography
+Pillow
+reportlab

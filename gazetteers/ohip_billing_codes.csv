@@ -1,0 +1,52 @@
+code,description,specialty
+A001,Minor assessment,General Practice
+A003,Intermediate assessment,General Practice
+A007,General assessment,General Practice
+A901,Consultation,General Practice
+C003,Comprehensive mental health,Psychiatry
+C004,Special psychiatric assessment,Psychiatry
+C013,Psychotherapy,Psychiatry
+E401,Electroencephalography (EEG),Neurology
+E402,Evoked potential study,Neurology
+G012,Spirometry,Respirology
+G013,Body plethysmography,Respirology
+G267,Coronary angiography,Cardiology
+G268,Left heart catheterization,Cardiology
+G320,Echocardiography,Cardiology
+G321,Stress echocardiography,Cardiology
+H001,Ophthalmoscopy,Ophthalmology
+H002,Visual field examination,Ophthalmology
+J001,Audit – alcohol use,Addiction Medicine
+K017,Arthrocentesis,Rheumatology
+K018,Joint injection,Rheumatology
+L115,Lumbar puncture,Neurology
+L116,Myelography,Radiology
+M005,Cataract extraction,Ophthalmology
+M006,Intraocular lens implant,Ophthalmology
+N005,Appendectomy,General Surgery
+N020,Laparoscopic cholecystectomy,General Surgery
+N021,Open cholecystectomy,General Surgery
+P003,Colonoscopy,Gastroenterology
+P004,Sigmoidoscopy,Gastroenterology
+P005,Upper GI endoscopy,Gastroenterology
+P016,ERCP,Gastroenterology
+Q040,Renal biopsy,Nephrology
+Q041,Bone marrow biopsy,Hematology
+R001,Physical therapy assessment,Rehabilitation
+R002,Occupational therapy assessment,Rehabilitation
+S001,Audiological assessment,Otolaryngology
+S002,Tympanometry,Otolaryngology
+T001,Dermatology consultation,Dermatology
+T002,Patch testing,Dermatology
+U001,Thyroid ultrasound,Radiology
+U002,Abdominal ultrasound,Radiology
+U003,Obstetric ultrasound,Obstetrics
+V001,Bone densitometry,Endocrinology
+V002,Glucose tolerance test,Endocrinology
+W001,Sleep study,Respirology
+W002,Polysomnography,Neurology
+X001,CT scan head,Radiology
+X002,MRI brain,Radiology
+X003,Chest X-ray,Radiology
+Z001,Genetic counselling,Genetics
+Z002,Chromosomal analysis,Genetics

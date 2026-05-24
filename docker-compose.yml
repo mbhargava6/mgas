@@ -1,0 +1,46 @@
+services:
+  vault:
+    build: ./vault
+    ports:
+      - "8000:8000"
+    env_file: .env
+    volumes:
+      - vault-data:/vault/data
+      - ./gazetteers:/gazetteers:ro
+    depends_on:
+      - worker
+    networks:
+      - mgas-net
+
+  worker:
+    build: ./worker
+    env_file: .env
+    volumes:
+      - ./gazetteers:/gazetteers:ro
+    networks:
+      - mgas-net
+
+  portal:
+    build: ./portal
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_VAULT_URL=http://localhost:8000
+    networks:
+      - mgas-net
+
+  softhsm:
+    image: psmiraglia/softhsm
+    volumes:
+      - softhsm-data:/var/lib/softhsm/tokens
+    networks:
+      - mgas-net
+
+volumes:
+  vault-data:
+  softhsm-data:
+
+networks:
+  mgas-net:
+    driver: bridge
+    internal: false
